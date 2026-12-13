@@ -16,6 +16,7 @@
 1. 大多时间都卡在下载，镜像配置等问题上，经常出现教程三步卡住四步的问题，求助于ai又，ai又输出一大串难以理解的解决方法，尝试过后却还是不能解决。
 2. 不知道自己在做什么。目标明明是安装A，结果经常出现安装了B是为安装C的情况，而我在对linux还是一知半解的情况下更难以理解这些操作的意义。
 3. 陌生环境不熟悉，而且对不同于windows的系统操作陌生，只能对ai生成的内容照本宣科，出现问题也是找ai解决。
+![1](images/1.png)
 
 #### 虚拟环境
 虚拟环境的作用是方便不兼容工具的管理与python的管理。已在zze目录下创建了venv，但在.gitignore中忽略，没有上传至github。
@@ -27,7 +28,8 @@ python -m venv venvname[^1]
 ```
 scripts activate
 ```
-成果展示在images中
+成果展示
+<img src="images/2.png" width="200" alt="  ">
 
 #### linux接入agent
 已装好
@@ -38,7 +40,10 @@ nvm use 24
 ```
 dsh web
 ```
-成果展示在images中
+成果展示
+
+<img src="images/3.png" width="400" alt="  ">
+<img src="images/4.png" width="600" alt="  ">
 
 ？djangov是什么
 
