@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="276" viewBox="0 0 880 276" font-family="Segoe UI, Microsoft YaHei, sans-serif">
+<rect width="880" height="276" fill="#ffffff"/>
+<text x="104" y="26" font-size="16" fill="#111827" font-weight="600">文件占用空间 Top 6 扩展名</text>
+<text x="104" y="42" font-size="11" fill="#6b7280">共 16 个文件 · 229.2 KB</text>
+<rect x="104" y="46" width="660.0" height="22" rx="3" fill="#3b82f6" opacity="0.95"/>
+<text x="94" y="61" font-size="12" fill="#374151" text-anchor="end">.png</text>
+<text x="772.0" y="61" font-size="11" fill="#6b7280">215.7 KB · 94.1%</text>
+<rect x="104" y="80" width="40.9" height="22" rx="3" fill="#3b82f6" opacity="0.90"/>
+<text x="94" y="95" font-size="12" fill="#374151" text-anchor="end">.py</text>
+<text x="152.9" y="95" font-size="11" fill="#6b7280">13.4 KB · 5.8%</text>
+<rect x="104" y="114" width="2.0" height="22" rx="3" fill="#3b82f6" opacity="0.85"/>
+<text x="94" y="129" font-size="12" fill="#374151" text-anchor="end">.txt</text>
+<text x="114.0" y="129" font-size="11" fill="#6b7280">59 B · 0.0%</text>
+<rect x="104" y="148" width="2.0" height="22" rx="3" fill="#3b82f6" opacity="0.80"/>
+<text x="94" y="163" font-size="12" fill="#374151" text-anchor="end">.md</text>
+<text x="114.0" y="163" font-size="11" fill="#6b7280">9 B · 0.0%</text>
+<rect x="104" y="182" width="2.0" height="22" rx="3" fill="#3b82f6" opacity="0.75"/>
+<text x="94" y="197" font-size="12" fill="#374151" text-anchor="end">.cpp</text>
+<text x="114.0" y="197" font-size="11" fill="#6b7280">8 B · 0.0%</text>
+<rect x="104" y="216" width="2.0" height="22" rx="3" fill="#3b82f6" opacity="0.70"/>
+<text x="94" y="231" font-size="12" fill="#374151" text-anchor="end">(无扩展名)</text>
+<text x="114.0" y="231" font-size="11" fill="#6b7280">6 B · 0.0%</text>
+</svg>
